@@ -1,0 +1,10 @@
+name: hello
+on:
+  push:
+    branches: ["v-*"]
+jobs:
+  hello:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - run: echo hello
