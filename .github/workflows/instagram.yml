@@ -1,0 +1,21 @@
+name: instagram
+on:
+  schedule:            # UTC. The first run of each pair waits for the exact time, the others only help if GitHub was late
+    - cron: "17 10,16 * * *"
+    - cron: "12 11,12,17,18 * * *"
+  workflow_dispatch:
+  push:
+    branches: [check]  # a trial: everything except publishing
+concurrency:
+  group: instagram
+permissions:
+  contents: write
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/instagram.py ${{ github.event_name == 'push' && 'check' || 'post' }}
+        env:
+          AFTERFRAME_KEY: ${{ secrets.AFTERFRAME_KEY }}
