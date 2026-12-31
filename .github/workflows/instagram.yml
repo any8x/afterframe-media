@@ -1,8 +1,7 @@
 name: instagram
 on:
-  schedule:            # UTC. The first run of each pair waits for the exact time, the others only help if GitHub was late
-    - cron: "17 10,16 * * *"
-    - cron: "12 11,12,17,18 * * *"
+  schedule:            # UTC. GitHub often starts late or not at all, so there are many starts; the first one within an hour waits for the exact time
+    - cron: "7,27,47 9-12,15-18 * * *"
   workflow_dispatch:
   push:
     branches: [check]  # a trial: everything except publishing
