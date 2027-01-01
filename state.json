@@ -1,0 +1,44 @@
+{
+ "tried": [
+  "caleb_hears_the_narrator-instagram",
+  "typo_in_reality-instagram",
+  "my_wife_is_floating-instagram"
+ ],
+ "log": [
+  {
+   "time": "2026-12-30T23:50:03Z",
+   "post": "i_deleted_tuesday-instagram",
+   "what": "trial: Instagram has taken the video, nothing was published"
+  },
+  {
+   "time": "2026-12-31T21:59:15Z",
+   "post": "caleb_hears_the_narrator-instagram",
+   "what": "publishing"
+  },
+  {
+   "time": "2026-12-31T21:59:25Z",
+   "post": "caleb_hears_the_narrator-instagram",
+   "what": "published 18130729126904662"
+  },
+  {
+   "time": "2027-01-01T17:18:01Z",
+   "post": "typo_in_reality-instagram",
+   "what": "publishing"
+  },
+  {
+   "time": "2027-01-01T17:18:11Z",
+   "post": "typo_in_reality-instagram",
+   "what": "published 18122863363808890"
+  },
+  {
+   "time": "2027-01-01T23:58:56Z",
+   "post": "my_wife_is_floating-instagram",
+   "what": "publishing"
+  },
+  {
+   "time": "2027-01-01T23:59:06Z",
+   "post": "my_wife_is_floating-instagram",
+   "what": "published 18130079113934287"
+  }
+ ]
+}
