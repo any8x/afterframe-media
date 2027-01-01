@@ -3,7 +3,7 @@ Branch `queue`: posts and videos, encrypted. Branch `now`: the one video Instagr
 import datetime, hashlib, json, os, re, secrets, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 
 REPO, CHECK = os.environ.get("GITHUB_REPOSITORY", ""), sys.argv[1:] == ["check"]
-EARLY, LATE = 3600, 6 * 3600      # looks this far ahead and waits; later than this nothing is published any more
+EARLY, LATE = 3 * 3600, 20 * 3600      # looks this far ahead and waits; later than this nothing is published any more
 API = os.environ.get("AFTERFRAME_API", "https://graph.facebook.com/v27.0")
 now = time.time
 

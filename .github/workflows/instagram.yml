@@ -1,7 +1,7 @@
 name: instagram
 on:
-  schedule:            # UTC. GitHub often starts late or not at all, so there are many starts; the first one within an hour waits for the exact time
-    - cron: "7,27,47 9-12,15-18 * * *"
+  schedule:            # UTC. GitHub often starts late or not at all, so there are many starts; the first one within three hours waits for the exact time
+    - cron: "7,27,47 * * * *"
   workflow_dispatch:
   push:
     branches: [check]  # a trial: everything except publishing
@@ -12,7 +12,7 @@ permissions:
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 100
+    timeout-minutes: 260
     steps:
       - uses: actions/checkout@v4
       - run: python3 .github/instagram.py ${{ github.event_name == 'push' && 'check' || 'post' }}
